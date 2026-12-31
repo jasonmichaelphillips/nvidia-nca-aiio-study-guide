@@ -3,8 +3,8 @@ description: "Comprehensive exam prep for the NVIDIA Certified Associate: AI Inf
 author: "Zia Zeeshan"
 
 remote_theme: just-the-docs/just-the-docs@v0.10.0
-baseurl: "/nvidia-nca-aiio-study-guide"
-url: ""
+baseurl: ""
+url: "https://nca-aiio.jasonmichaelphillips.com"
 
 # Theme settings
 color_scheme: light
@@ -51,6 +51,10 @@ plugins:
   - jekyll-remote-theme
   - jekyll-seo-tag
   - jekyll-github-metadata
+
+# Preserve Cloudflare Pages headers file through the Jekyll build
+include:
+  - _headers
 
 # Exclude from build
 exclude:
