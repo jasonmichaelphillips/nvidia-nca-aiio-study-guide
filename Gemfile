@@ -6,3 +6,4 @@ gem "jekyll-seo-tag"
 gem "jekyll-github-metadata"
 
 gem "bigdecimal"
+gem "jekyll-include-cache"
