@@ -6,7 +6,7 @@ This repository contains structured study notes, diagrams, screenshots from the 
 
 ## Browse the full guide
 
-**[Open the Study Guide site →](https://nca-aiio.jasonmichaelphillips.com)**
+**[Open the Study Guide site →](https://nca-aiio.jasonmichaelphillips.com)** (Google sign-in required)
 
 ## What's inside
 
