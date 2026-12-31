@@ -6,7 +6,7 @@ This repository contains structured study notes, diagrams, screenshots from the 
 
 ## Browse the full guide
 
-**[Open the Study Guide site →](https://ziash.github.io/nvidia-nca-aiio-study-guide)**
+**[Open the Study Guide site →](https://nca-aiio.jasonmichaelphillips.com)**
 
 ## What's inside
 
